@@ -1,0 +1,4 @@
+Model,Test F1 (mean),Test F1 (std),95% CI low,95% CI high,Train-test gap (mean),Train-test gap (std),Fit time per fold (s)
+KNN,0.7933,0.0031,0.7924,0.7942,0.056,0.0036,0.0475
+Random Forest,0.8039,0.0027,0.8031,0.8047,0.1961,0.0027,5.3524
+SVM,0.8161,0.0026,0.8153,0.8168,0.0006,0.0034,15.8809

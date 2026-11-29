@@ -1,0 +1,4 @@
+A,B,mean diff (A-B),corrected t,p (corrected t),p (Wilcoxon),p Holm (corrected t)
+KNN,Random Forest,-0.0106,-7.574,0.0,0.0,0.0
+KNN,SVM,-0.0228,-14.0287,0.0,0.0,0.0
+Random Forest,SVM,-0.0122,-9.6246,0.0,0.0,0.0

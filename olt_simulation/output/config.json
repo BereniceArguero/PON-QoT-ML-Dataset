@@ -1,0 +1,33 @@
+{
+  "n_onus": 32,
+  "upstream_gbps": 1.24416,
+  "cycle_ms": 1.0,
+  "duration_s": 5.0,
+  "target_load": 1.0,
+  "overhead_frac": 0.05,
+  "onu_buffer_kb": 512.0,
+  "warmup_ms": 500.0,
+  "fiber_min_km": 1.0,
+  "fiber_max_km": 20.0,
+  "tx_power_dbm": 3.0,
+  "fiber_loss_db_per_km": 0.35,
+  "splitter_excess_db": 1.5,
+  "connector_loss_db": 1.0,
+  "rx_sensitivity_dbm": -28.0,
+  "faulty_onus": 3,
+  "fault_extra_db": 12.0,
+  "class_shares": {
+    "gaming": 0.1,
+    "video": 0.1,
+    "web": 0.05,
+    "iot": 0.1
+  },
+  "sla_p95_ms": {
+    "gaming": 10.0,
+    "video": 50.0,
+    "web": 100.0,
+    "iot": 200.0
+  },
+  "sla_max_loss": 0.01,
+  "seed": 42
+}

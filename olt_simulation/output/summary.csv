@@ -1,0 +1,5 @@
+scheme,utilization_pct,throughput_mbps,offered_mbps,mean_delay_ms,gaming_p95_ms,sla_ok_pct,loss_pct
+Static TDMA,87.974,1003.969,1198.299,59.402,125.024,20.615,14.929
+IPACT (class-blind),99.677,1141.553,1198.299,19.996,65.047,53.538,3.936
+ML-QoS DBA,99.677,1142.133,1198.299,27.298,149.04,53.538,3.392
+Oracle-QoS DBA,99.677,1141.638,1198.299,24.559,1.097,58.154,3.865
